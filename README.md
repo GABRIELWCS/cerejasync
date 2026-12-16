@@ -196,14 +196,16 @@ Em breve.
 
 **Gabriel Willian Da Costa Souza**
 
-LinkedIn:
-> [linkedin]https://www.linkedin.com/in/gabriel-souza-553224247/
+<p>
+  <a href="https://www.linkedin.com/in/gabriel-souza-553224247/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-GitHub:
-> https://github.com/GABRIELWCS
+  <a href="https://github.com/GABRIELWCS">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-Email:
-> 📩 gabriel.souzaprofissional@outlook.com
 
 ---
 
