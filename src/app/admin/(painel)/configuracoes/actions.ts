@@ -49,9 +49,8 @@ export async function updateDealership(
 
   // ================= UPDATE DEALERSHIP =================
 
-  const { error } = await supabase
-    .from("dealerships")
-    .update({
+  const dealershipUpdate = Object.fromEntries(
+    Object.entries({
       name: formData.get("name"),
       phone: formData.get("phone"),
       instagram: formData.get("instagram"),
@@ -66,19 +65,25 @@ export async function updateDealership(
       ...(images?.hero && {
         hero_image: images.hero,
       }),
-    })
-    .eq("id", dealership.id);
+    }).filter(([, value]) => value !== null)
+  );
 
-  if (error) {
-    console.error("Erro ao atualizar concessionária:", error);
-    throw error;
+  if (Object.keys(dealershipUpdate).length > 0) {
+    const { error } = await supabase
+      .from("dealerships")
+      .update(dealershipUpdate)
+      .eq("id", dealership.id);
+
+    if (error) {
+      console.error("Erro ao atualizar concessionária:", error);
+      throw error;
+    }
   }
 
   // ================= UPDATE SETTINGS =================
 
-  const { error: settingsError } = await supabase
-    .from("dealership_settings")
-    .update({
+  const settingsUpdate = Object.fromEntries(
+    Object.entries({
       // Cores
       primary_color: formData.get("primary_color"),
       secondary_color: formData.get("secondary_color"),
@@ -119,22 +124,29 @@ export async function updateDealership(
       header_background: formData.get("header_background"),
       header_text_color: formData.get("header_text_color"),
 
-      // Botões do Hero
+      // Botões
       button_primary_color: formData.get("button_primary_color"),
       button_primary_text: formData.get("button_primary_text"),
 
       button_secondary_color: formData.get("button_secondary_color"),
       button_secondary_text: formData.get("button_secondary_text"),
       button_secondary_border: formData.get("button_secondary_border"),
-    })
-    .eq("dealership_id", dealership.id);
+    }).filter(([, value]) => value !== null)
+  );
 
-  if (settingsError) {
-    console.error(
-      "Erro ao atualizar configurações:",
-      settingsError
-    );
-    throw settingsError;
+  if (Object.keys(settingsUpdate).length > 0) {
+    const { error: settingsError } = await supabase
+      .from("dealership_settings")
+      .update(settingsUpdate)
+      .eq("dealership_id", dealership.id);
+
+    if (settingsError) {
+      console.error(
+        "Erro ao atualizar configurações:",
+        settingsError
+      );
+      throw settingsError;
+    }
   }
 
   // ================= REMOVE IMAGENS ANTIGAS =================

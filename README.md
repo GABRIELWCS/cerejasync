@@ -1,36 +1,226 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+<img src="images/LogoCerejaSync.png" alt="CerejaSync Logo" width="180" />
 
-First, run the development server:
+# 🍒 CerejaSync
+
+### Plataforma SaaS White Label para Concessionárias de Veículos
+
+Sistema moderno desenvolvido em **Next.js + Supabase**, permitindo que concessionárias tenham um site profissional totalmente gerenciável através de um painel administrativo.
+
+<br>
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
+![Supabase](https://img.shields.io/badge/Supabase-Database-3ECF8E?logo=supabase)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38BDF8?logo=tailwindcss)
+
+</div>
+
+---
+
+# Sobre
+
+O CerejaSync é uma plataforma SaaS White Label desenvolvida para concessionárias de veículos.
+
+Cada concessionária possui seu próprio painel administrativo, permitindo gerenciar veículos, conteúdo do site, identidade visual, oportunidades de vendas e relacionamento com clientes.
+
+O objetivo é substituir sites estáticos por uma plataforma moderna, personalizável e escalável.
+
+
+## Status
+
+🚧 Em desenvolvimento ativo
+
+
+## 🌐 Site Público
+
+- Página inicial dinâmica
+- Hero configurável
+- Banner promocional
+- Veículos em destaque
+- Estoque completo
+- Pesquisa por veículos
+- Página individual do veículo
+- Galeria de imagens
+- Página de financiamento
+- Contato
+
+---
+
+## ⚙️ Painel Administrativo
+
+- Login administrativo
+- Dashboard
+- Cadastro de veículos
+- Edição de veículos
+- Exclusão de veículos
+- Upload de imagem principal
+- Galeria de fotos
+- Configurações do site
+- Hero dinâmico
+- Banner dinâmico
+- SEO
+- Cores personalizadas
+
+---
+
+## 🚗 Gestão de Veículos
+
+- Cadastro completo
+- Marca
+- Modelo
+- Versão
+- Motor
+- Combustível
+- Câmbio
+- Quilometragem
+- Valor
+- Destaque
+- Vendido
+- Fotos ilimitadas
+
+---
+
+## 📊 CRM
+
+- Oportunidades
+- Registro de vendas
+- Histórico de clientes
+- Simulação de financiamento
+
+---
+
+# 🛠️ Tecnologias
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- Server Actions
+- App Router
+
+---
+
+# 📂 Estrutura
+
+```
+public
+ ├──images
+    ├──hero
+    ├──icons
+    logocereja.png
+    LogoCerejaSync.png
+    Mascote.png
+
+   src
+    ├── app
+    ├── components
+    ├── context 
+    ├── hooks
+    ├── lib
+    ├── services
+    ├── styles
+    ├── types
+    ├── constants
+    ├── config
+    
+```
+
+---
+
+# 🚀 Instalação
+
+Clone o projeto
+
+```bash
+git clone https://github.com/GABRIELWCS/cerejasync.git
+```
+
+Entre na pasta
+
+```bash
+cd cerejasync
+```
+
+Instale as dependências
+
+```bash
+npm install
+```
+
+Configure o arquivo
+
+```env
+.env.local
+```
+
+Execute
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# 📌 Roadmap
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [x] Site público
+- [x] Painel administrativo
+- [x] Gestão de veículos
+- [x] SEO
+- [x] Banner dinâmico
+- [x] Hero dinâmico
+- [x] Galeria de imagens
+- [x] Configurações
+- [x] Dashboard com gráficos
+- [ ] CRM completo
+- [ ] Relatórios
+- [ ] Multi-tenant
+- [ ] Super Admin
+- [ ] Assinaturas
+- [ ] Pagamentos
+- [ ] Aplicativo Mobile
+- [ ] CherryIA
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# 📸 Screenshots
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Em breve.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 👨‍💻 Autor
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Gabriel Willian Da Costa Souza**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+LinkedIn:
+> https://www.linkedin.com/in/gabriel-souza-553224247/
+
+GitHub:
+> https://github.com/GABRIELWCS
+
+Email:
+> 📩 gabriel.souzaprofissional@outlook.com
+
+---
+
+# 📄 Licença
+
+Este projeto é proprietário.
+
+O código não pode ser copiado, redistribuído ou utilizado sem autorização do autor.
+
+---
+
+<div align="center">
+
+### 🍒 CerejaSync
+
+Uma plataforma moderna para digitalizar concessionárias de veículos.
+
+</div>
