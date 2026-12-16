@@ -197,7 +197,7 @@ Em breve.
 **Gabriel Willian Da Costa Souza**
 
 LinkedIn:
-> https://www.linkedin.com/in/gabriel-souza-553224247/
+> [linkedin]https://www.linkedin.com/in/gabriel-souza-553224247/
 
 GitHub:
 > https://github.com/GABRIELWCS
