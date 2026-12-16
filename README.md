@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/images/LogoCerejaSync.png" alt="CerejaSync Logo" width="180" />
+<img src="public/images/LogoCerejaSyncGIT.png" alt="CerejaSync Logo" width="180" />
 
 ### Plataforma SaaS White Label para Concessionárias de Veículos
 
