@@ -1,0 +1,23 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "files.autoSave": "afterDelay",
+
+  "typescript.preferences.updateImportsOnFileMove.enabled": "always",
+  "javascript.preferences.updateImportsOnFileMove.enabled": "always",
+
+  "tailwindCSS.emmetCompletions": true,
+
+  "editor.inlineSuggest.enabled": true
+}
